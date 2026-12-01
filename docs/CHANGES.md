@@ -1,5 +1,10 @@
 # Changelog
 
+## Current Release: [v1.8.26](changelogs/1.8.26.md) - 2026-12-01
+
+- Track RGX-Framework v2.23.0 across the flavor TOCs and reference contract handshake.
+- Exercise the new combat and profession callbacks through the framework contract checks.
+
 ## Current Release: [v1.8.25](changelogs/1.8.25.md) - 2026-11-30
 
 - Track RGX-Framework v2.22.0 across the flavor TOCs and reference contract handshake.
