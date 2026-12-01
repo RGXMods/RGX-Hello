@@ -1,5 +1,10 @@
 # Changelog
 
+## Current Release: [v1.8.28](changelogs/1.8.28.md) - 2026-12-01
+
+- Track the 2.24.1 dependency contract in every flavor manifest.
+- Retain the existing reference behavior and visual harness.
+
 ## Current Release: [v1.8.27](changelogs/1.8.27.md) - 2026-12-01
 
 - Track RGX-Framework v2.24.0 across the flavor TOCs and reference contract handshake.
