@@ -1,6 +1,6 @@
 # Changelog
 
-## Current Release: [v1.8.29](changelogs/1.8.29.md) - 2026-12-09
+## Current Release: [v1.8.30](changelogs/1.8.30.md) - 2026-12-09
 
 - Track the RGX-Framework 2.25.0 dependency contract in every flavor manifest.
 - Exercise the new combat callbacks and the clamped slider thumb travel through the framework contract checks.
