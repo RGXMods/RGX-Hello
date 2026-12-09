@@ -1,5 +1,10 @@
 # Changelog
 
+## Current Release: [v1.8.31](changelogs/1.8.31.md) - 2026-12-09
+
+- Track RGX-Framework 2.25.2 in every flavor TOC.
+- No addon behaviour change; keeps the reference addon aligned with the framework release gate.
+
 ## Current Release: [v1.8.30](changelogs/1.8.30.md) - 2026-12-09
 
 - Track the RGX-Framework 2.25.0 dependency contract in every flavor manifest.
