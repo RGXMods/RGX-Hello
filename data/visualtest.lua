@@ -688,9 +688,9 @@ local function BuildDesignTab(frame)
     end)
     add(reset, 14)
 
-    -- Interface style selector test: framework/retail/classic/forever.
-    -- Session-only (framework settings persist); the rebuilt sample shows
-    -- corners + palette immediately, open windows re-skin on reload.
+    -- Interface style selector test: the four styles the Framework currently
+    -- lists. Session-only (framework settings persist); the rebuilt sample
+    -- shows corners + palette immediately, open windows re-skin on reload.
     add(UI:CreateLabel(frame, {
         text = "Interface Style Test",
         size = "large",
@@ -698,7 +698,7 @@ local function BuildDesignTab(frame)
     }))
 
     local styleStatus = UI:CreateLabel(frame, {
-        text = "Style: framework (session only).",
+        text = "Style: " .. (D:GetStyleId() or "custom") .. " (session only).",
         size = "small",
         color = "normal",
         width = 340,
@@ -736,10 +736,16 @@ local function BuildDesignTab(frame)
         Log("Interface style", name, D.cornerStyle)
     end
 
-    for i, styleName in ipairs({ "framework", "retail", "classic", "forever" }) do
-        local btn = UI:CreateButton(styleRow, styleName, 76, 22)
+    local styles = {
+        { id = "framework", label = "Square" },
+        { id = "materialround", label = "Round" },
+        { id = "classic", label = "Classic" },
+        { id = "forever", label = "Forever" },
+    }
+    for i, style in ipairs(styles) do
+        local btn = UI:CreateButton(styleRow, style.label, 76, 22)
         btn:SetPoint("TOPLEFT", styleRow, "TOPLEFT", (i - 1) * 84, 0)
-        btn:SetScript("OnClick", function() ApplyStyle(styleName) end)
+        btn:SetScript("OnClick", function() ApplyStyle(style.id) end)
     end
 
     add(UI:CreateLabel(frame, {
