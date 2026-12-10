@@ -1,5 +1,11 @@
 # Changelog
 
+## Current Release: [v1.8.32](changelogs/1.8.32.md) - 2026-12-10
+
+- Track RGX-Framework 2.25.4 in every flavor TOC.
+- The visual harness tests the current Square, Round, Classic and Forever styles and includes the live inventory materials page.
+- XML comments remain valid without changing the RGX-Hello developer name or logo.
+
 ## Current Release: [v1.8.31](changelogs/1.8.31.md) - 2026-12-09
 
 - Track RGX-Framework 2.25.2 in every flavor TOC.
