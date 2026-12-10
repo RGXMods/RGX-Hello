@@ -1,5 +1,10 @@
 # Changelog
 
+## Current Release: [v1.8.33](changelogs/1.8.33.md) - 2026-12-10
+
+- Track RGX-Framework 2.25.6 and its shared addon header factory in every flavor TOC.
+- No addon behavior change; the visual harness and reference declaration are unchanged.
+
 ## Current Release: [v1.8.32](changelogs/1.8.32.md) - 2026-12-10
 
 - Track RGX-Framework 2.25.4 in every flavor TOC.
