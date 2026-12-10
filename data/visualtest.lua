@@ -818,6 +818,95 @@ local function BuildSystemTab(frame)
     }))
 end
 
+-- Live inventory/materials surface for the framework inventory module
+-- (RGX-Framework#38). Read-only queries plus one OnChanged subscription that
+-- exists only while the tab is visible.
+local function BuildInventoryTab(frame)
+    local UI = R:GetUI()
+    local Inventory = R:GetInventory()
+    local add = Place(frame)
+
+    add(UI:CreateLabel(frame, { text = "Inventory / materials", size = "normal", color = "accent" }), 6)
+
+    if not Inventory then
+        add(UI:CreateLabel(frame, {
+            text = "This framework build has no inventory module (needs 2.20.0 or newer). Update RGX-Framework to test live counts, bank flags, bag notifications and merged-material arithmetic.",
+            size = "small", color = "muted", wrap = true,
+        }))
+        return
+    end
+
+    local state = { itemID = "2589", bank = false, reagent = false } -- Linen Cloth
+    local bagEvents = 0
+    local unsubscribe = nil
+
+    local countText = UI:CreateLabel(frame, { text = "", size = "small", color = "muted", wrap = true })
+    local aggregateText = UI:CreateLabel(frame, { text = "", size = "small", color = "muted", wrap = true })
+    local eventText = UI:CreateLabel(frame, { text = "", size = "small", color = "muted", wrap = true })
+
+    local function Refresh()
+        local itemID = tonumber(state.itemID) or 2589
+        local includeBank = state.bank and true or false
+        local includeReagent = state.reagent and true or false
+
+        local count, err = Inventory:GetItemCount(itemID, includeBank, includeReagent)
+        countText:SetText(string.format("GetItemCount(%d, bank=%s, reagentBank=%s): %s",
+            itemID, tostring(includeBank), tostring(includeReagent),
+            count ~= nil and tostring(count) or ("unknown (" .. tostring(err or "no count") .. ")")))
+
+        local plan = Inventory:GetRemainingMaterials({
+            { crafts = 3, reagents = { [itemID] = 2 } },
+        }, { includeBank = includeBank, includeReagentBank = includeReagent })
+        local row = plan and plan[1]
+        if row then
+            aggregateText:SetText(string.format("GetRemainingMaterials(3 crafts x2): onHand=%s required=%s stillNeeded=%s known=%s",
+                tostring(row.onHandCount), tostring(row.requiredCount),
+                tostring(row.stillNeeded), tostring(row.countKnown)))
+        else
+            aggregateText:SetText("GetRemainingMaterials: no row returned")
+        end
+        eventText:SetText("Bag change notifications this session: " .. tostring(bagEvents))
+    end
+
+    add(UI:CreateTextInput(frame, {
+        key = "itemID", label = "Sample item ID", storage = state, default = "2589",
+        placeholder = "2589",
+        onChange = function() Refresh() end,
+    }), 6)
+    add(UI:CreateSwitch(frame, {
+        key = "bank", label = "Include bank", storage = state, default = false,
+        onChange = function() Refresh() end,
+    }), 4)
+    add(UI:CreateSwitch(frame, {
+        key = "reagent", label = "Include reagent bank", storage = state, default = false,
+        onChange = function() Refresh() end,
+    }), 6)
+    add(UI:CreateButton(frame, { text = "Refresh counts", width = 140, onClick = Refresh }), 8)
+    add(countText, 4)
+    add(aggregateText, 4)
+    add(eventText, 10)
+    add(UI:CreateLabel(frame, {
+        text = "OnChanged is subscribed only while this tab is shown and released on hide; reopen to confirm no duplicate callbacks.",
+        size = "small", color = "muted", wrap = true,
+    }))
+
+    frame:HookScript("OnShow", function()
+        if not unsubscribe and type(Inventory.OnChanged) == "function" then
+            unsubscribe = Inventory:OnChanged(function()
+                bagEvents = bagEvents + 1
+                Refresh()
+            end)
+        end
+        Refresh()
+    end)
+    frame:HookScript("OnHide", function()
+        if unsubscribe then
+            unsubscribe()
+            unsubscribe = nil
+        end
+    end)
+end
+
 -- Register every test tab onto RGX-Hello's own options panel (the one built by
 -- data/core.lua's RGXAddon declaration). This runs at file-parse time -- before
 -- RGX-Hello's ADDON_LOADED builds the panel -- so /rgxhello and /rgxvisual open
@@ -833,6 +922,7 @@ local TEST_TABS = {
     { text = "Minimap",   content = BuildMinimapTab },
     { text = "Design",    content = BuildDesignTab },
     { text = "System",    content = BuildSystemTab },
+    { text = "Inventory", content = BuildInventoryTab },
 }
 -- Each page is built on the panel's scrolling canvas (frame._rgxCanvas), so it scrolls inside the panel.
 for _, t in ipairs(TEST_TABS) do
