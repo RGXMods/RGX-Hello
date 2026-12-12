@@ -1,5 +1,10 @@
 # Changelog
 
+## Current Release: [v1.8.37](changelogs/1.8.37.md) - 2026-12-11
+
+- Track RGX-Framework 2.25.10 in every TOC.
+- Update Retail's interface to 120107.
+
 ## Current Release: [v1.8.36](changelogs/1.8.36.md) - 2026-12-11
 
 - Track RGX-Framework 2.25.9 in every TOC.
