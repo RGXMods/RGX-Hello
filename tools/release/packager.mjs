@@ -14,8 +14,8 @@
 //   - Fails closed on script/executable extensions anywhere in the package:
 //     .sh .ps1 .bat .cmd .py .js .mjs .cjs .exe .dll — CI tooling is never
 //     player payload.
-//   - The zip is deterministic: sorted entries and fixed 1980 timestamps, so
-//     the same tree always rebuilds byte-identically.
+//   - Sorted entries and fixed 1980 timestamps give repeatable output for
+//     the same file bytes and Node/zlib build.
 //
 // Zero npm dependencies: Node >= 18 builtins only.
 import { execFileSync } from "node:child_process";
@@ -228,6 +228,7 @@ const entries = included.map((path) => {
   return { path: `${packageAs}/${path}`, data: readFileSync(full) };
 });
 
+console.log(`PACKAGE ENV  Node ${process.version}, zlib ${process.versions.zlib}, ${process.platform}/${process.arch}`);
 const zip = buildZip(entries);
 rmSync(out, { recursive: true, force: true });
 mkdirSync(out, { recursive: true });
