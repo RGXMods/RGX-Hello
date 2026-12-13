@@ -1,6 +1,10 @@
 # Changelog
 
-## Current Release: [v1.8.41](changelogs/1.8.41.md) - 2026-12-13
+## Current Release: [v1.8.42](changelogs/1.8.42.md) - 2026-12-13
+
+- Remove CI configuration and the Wago listing from the addon ZIP.
+
+## [v1.8.41](changelogs/1.8.41.md) - 2026-12-13
 
 - Require RGX-Framework 2.28.1 across all flavors for the profile export fixes.
 
