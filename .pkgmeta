@@ -6,15 +6,15 @@ package-as: RGX-Hello
 
 license: LICENSE
 
-# Without manual-changelog the packager auto-generates CHANGELOG.md from raw
-# git commit messages, which is what ends up in the player-facing zip. Point
-# it at the curated changelog instead (same pattern as RGX-Framework).
+# Release notes are published separately from the player archive.
 manual-changelog:
   filename: docs/CHANGES.md
   markup-type: markdown
 
 ignore:
   - .gitignore
+  - .gitlab-ci.yml
+  - wago_description.md
   - README.md
   - AGENTS.md
   - media/README.md

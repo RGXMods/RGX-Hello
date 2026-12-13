@@ -147,6 +147,12 @@ jobs:
           version="${{ steps.version.outputs.version }}"
           short="${version#v}"
           node tools/release/packager.mjs --toc RGX-Hello.toc --out artifacts
+          archive="artifacts/RGX-Hello-v${short}.zip"
+          unzip -tq "$archive"
+          printf 'RGX-Hello/%s\n' LICENSE RGX-Hello.toc RGX-Hello_{Cata,Mists,TBC,Vanilla,Wrath}.toc \
+            RGX-Hello.xml data/core.lua data/visualtest.lua media/icon.tga | LC_ALL=C sort > "$RUNNER_TEMP/expected-files"
+          unzip -Z1 "$archive" | LC_ALL=C sort > "$RUNNER_TEMP/packaged-files"
+          diff -u "$RUNNER_TEMP/expected-files" "$RUNNER_TEMP/packaged-files"
 
       - name: Publish Release
         if: startsWith(github.ref, 'refs/tags/')

@@ -128,8 +128,18 @@ RGX-Hello/
 ├── media/
 │   └── icon.tga        # Local icon asset; the declaration uses the framework logo
 └── docs/
-    └── CHANGES.md      # Curated changelog (packaged as CHANGELOG.md)
+    └── CHANGES.md      # Curated changelog (not installed)
 ```
+
+### Rebuilding a release
+
+From a clean checkout of the release tag, run `node tools/release/packager.mjs --toc RGX-Hello.toc --out artifacts`.
+The ZIP contains the license, six TOCs, alternate XML loader, two Lua files and icon. CI configuration,
+store descriptions and release notes stay outside the addon folder.
+
+For an exact ZIP checksum, use the same Node.js build, zlib version, platform and architecture
+reported in the release job's **Build Package** step. Different DEFLATE implementations can
+produce different compressed bytes even when every extracted file matches.
 
 ## License
 
