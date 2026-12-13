@@ -20,3 +20,4 @@ ignore:
   - media/README.md
   - docs
   - tools
+  - tests
