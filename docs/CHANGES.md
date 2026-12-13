@@ -1,6 +1,11 @@
 # Changelog
 
-## Current Release: [v1.8.39](changelogs/1.8.39.md) - 2026-12-13
+## Current Release: [v1.8.40](changelogs/1.8.40.md) - 2026-12-13
+
+- Align the reference addon with RGX-Framework 2.28.0 on every flavor.
+- Carry the release-workflow changelog fix so a prose-only note can publish.
+
+## [v1.8.39](changelogs/1.8.39.md) - 2026-12-13
 
 - Align the reference addon with RGX-Framework 2.27.0 on every flavor.
 
