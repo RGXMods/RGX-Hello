@@ -1,6 +1,10 @@
 # Changelog
 
-## Current Release: [v1.8.40](changelogs/1.8.40.md) - 2026-12-13
+## Current Release: [v1.8.41](changelogs/1.8.41.md) - 2026-12-13
+
+- Require RGX-Framework 2.28.1 across all flavors for the profile export fixes.
+
+## [v1.8.40](changelogs/1.8.40.md) - 2026-12-13
 
 - Align the reference addon with RGX-Framework 2.28.0 on every flavor.
 - Carry the release-workflow changelog fix so a prose-only note can publish.
