@@ -1,6 +1,10 @@
 # Changelog
 
-## Current Release: [v1.8.38](changelogs/1.8.38.md) - 2026-12-12
+## Current Release: [v1.8.39](changelogs/1.8.39.md) - 2026-12-13
+
+- Align the reference addon with RGX-Framework 2.27.0 on every flavor.
+
+## [v1.8.38](changelogs/1.8.38.md) - 2026-12-12
 
 - Aligns the minimum Framework version with 2.26.0 (shared header debug action).
 
