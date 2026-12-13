@@ -1,5 +1,10 @@
 # Changelog
 
+## Current Release: [v1.8.43](changelogs/1.8.43.md) - 2026-12-13
+
+- Require RGX-Framework 2.28.2, which honours an explicit `hideTabRow` on multi-tab panels.
+- No behaviour changes.
+
 ## Current Release: [v1.8.42](changelogs/1.8.42.md) - 2026-12-13
 
 - Remove CI configuration and the Wago listing from the addon ZIP.
