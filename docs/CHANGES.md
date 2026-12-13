@@ -1,6 +1,8 @@
 # Changelog
 
-## Current Release: [v1.8.37](changelogs/1.8.37.md) - 2026-12-11
+## Current Release: [v1.8.38](changelogs/1.8.38.md) - 2026-12-12
+
+- Aligns the minimum Framework version with 2.26.0 (shared header debug action).
 
 - Track RGX-Framework 2.25.10 in every TOC.
 - Update Retail's interface to 120107.
