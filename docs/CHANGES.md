@@ -1,6 +1,10 @@
 # Changelog
 
-## Current Release: [v1.8.45](changelogs/1.8.45.md) - 2026-12-13
+## Current Release: [v1.8.46](changelogs/1.8.46.md) - 2026-12-13
+
+- Require RGX-Framework 2.28.5 so an addon’s Settings page opens again after the Blizzard Settings window was closed.
+
+## [v1.8.45](changelogs/1.8.45.md) - 2026-12-13
 
 - Require RGX-Framework 2.28.4 for the shared card header styling.
 
