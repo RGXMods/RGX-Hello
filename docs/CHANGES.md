@@ -1,11 +1,16 @@
 # Changelog
 
-## Current Release: [v1.8.43](changelogs/1.8.43.md) - 2026-12-13
+## Current Release: [v1.8.44](changelogs/1.8.44.md) - 2026-12-13
+
+- Use the CurseForge pickaxe for the addon list and minimap.
+- Require RGX-Framework 2.28.3 in all six client manifests for the shared debug header fix.
+
+## [v1.8.43](changelogs/1.8.43.md) - 2026-12-13
 
 - Require RGX-Framework 2.28.2, which honours an explicit `hideTabRow` on multi-tab panels.
 - No behaviour changes.
 
-## Current Release: [v1.8.42](changelogs/1.8.42.md) - 2026-12-13
+## [v1.8.42](changelogs/1.8.42.md) - 2026-12-13
 
 - Remove CI configuration and the Wago listing from the addon ZIP.
 
@@ -29,58 +34,58 @@
 - Track RGX-Framework 2.25.10 in every TOC.
 - Update Retail's interface to 120107.
 
-## Current Release: [v1.8.36](changelogs/1.8.36.md) - 2026-12-11
+## [v1.8.36](changelogs/1.8.36.md) - 2026-12-11
 
 - Track RGX-Framework 2.25.9 in every TOC.
 - No addon behavior change.
 
-## Current Release: [v1.8.35](changelogs/1.8.35.md) - 2026-12-11
+## [v1.8.35](changelogs/1.8.35.md) - 2026-12-11
 
 - Track RGX-Framework 2.25.8 in every TOC.
 - No addon behavior change.
 
-## Current Release: [v1.8.34](changelogs/1.8.34.md) - 2026-12-11
+## [v1.8.34](changelogs/1.8.34.md) - 2026-12-11
 
 - Track RGX-Framework 2.25.7 in every TOC.
 - No addon behavior change.
 
-## Current Release: [v1.8.33](changelogs/1.8.33.md) - 2026-12-10
+## [v1.8.33](changelogs/1.8.33.md) - 2026-12-10
 
 - Track RGX-Framework 2.25.6 and its shared addon header factory in every flavor TOC.
 - No addon behavior change; the visual harness and reference declaration are unchanged.
 
-## Current Release: [v1.8.32](changelogs/1.8.32.md) - 2026-12-10
+## [v1.8.32](changelogs/1.8.32.md) - 2026-12-10
 
 - Track RGX-Framework 2.25.4 in every flavor TOC.
 - The visual harness tests the current Square, Round, Classic and Forever styles and includes the live inventory materials page.
 - XML comments remain valid without changing the RGX-Hello developer name or logo.
 
-## Current Release: [v1.8.31](changelogs/1.8.31.md) - 2026-12-09
+## [v1.8.31](changelogs/1.8.31.md) - 2026-12-09
 
 - Track RGX-Framework 2.25.2 in every flavor TOC.
 - No addon behaviour change; keeps the reference addon aligned with the framework release gate.
 
-## Current Release: [v1.8.30](changelogs/1.8.30.md) - 2026-12-09
+## [v1.8.30](changelogs/1.8.30.md) - 2026-12-09
 
 - Track the RGX-Framework 2.25.0 dependency contract in every flavor manifest.
 - Exercise the new combat callbacks and the clamped slider thumb travel through the framework contract checks.
 
-## Current Release: [v1.8.28](changelogs/1.8.28.md) - 2026-12-01
+## [v1.8.28](changelogs/1.8.28.md) - 2026-12-01
 
 - Track the 2.24.1 dependency contract in every flavor manifest.
 - Retain the existing reference behavior and visual harness.
 
-## Current Release: [v1.8.27](changelogs/1.8.27.md) - 2026-12-01
+## [v1.8.27](changelogs/1.8.27.md) - 2026-12-01
 
 - Track RGX-Framework v2.24.0 across the flavor TOCs and reference contract handshake.
 - Exercise the new pill-tab navigation through the framework contract checks.
 
-## Current Release: [v1.8.26](changelogs/1.8.26.md) - 2026-12-01
+## [v1.8.26](changelogs/1.8.26.md) - 2026-12-01
 
 - Track RGX-Framework v2.23.0 across the flavor TOCs and reference contract handshake.
 - Exercise the new combat and profession callbacks through the framework contract checks.
 
-## Current Release: [v1.8.25](changelogs/1.8.25.md) - 2026-11-30
+## [v1.8.25](changelogs/1.8.25.md) - 2026-11-30
 
 - Track RGX-Framework v2.22.0 across the flavor TOCs and reference contract handshake.
 
@@ -88,27 +93,27 @@
 
 - Track RGX-Framework v2.21.0 in every flavor TOC and the contract handshake.
 
-## Current Release: [v1.8.23](changelogs/1.8.23.md) - 2026-11-24
+## [v1.8.23](changelogs/1.8.23.md) - 2026-11-24
 
 - Track RGX-Framework v2.20.0 in every flavor TOC and the contract handshake.
 
-## Current Release: [v1.8.22](changelogs/1.8.22.md) - 2026-11-23
+## [v1.8.22](changelogs/1.8.22.md) - 2026-11-23
 
 - Track RGX-Framework v2.19.5 in every flavor TOC and the contract handshake.
 
-## Current Release: [v1.8.21](changelogs/1.8.21.md) - 2026-11-22
+## [v1.8.21](changelogs/1.8.21.md) - 2026-11-22
 
 - Track RGX-Framework v2.19.4 in every flavor TOC and the contract handshake.
 
-## Current Release: [v1.8.20](changelogs/1.8.20.md) - 2026-11-22
+## [v1.8.20](changelogs/1.8.20.md) - 2026-11-22
 
 - Track RGX-Framework v2.19.3 in every flavor TOC and the contract handshake.
 
-## Current Release: [v1.8.19](changelogs/1.8.19.md) - 2026-11-22
+## [v1.8.19](changelogs/1.8.19.md) - 2026-11-22
 
 - Track RGX-Framework v2.19.2 in every flavor TOC and the contract handshake.
 
-## Current Release: [v1.8.18](changelogs/1.8.18.md) - 2026-11-19
+## [v1.8.18](changelogs/1.8.18.md) - 2026-11-19
 
 - Track RGX-Framework v2.19.1: `X-RGX-Framework-MinVersion` and the `RGX:RequireContract` handshake floor are 2.19.1.
 

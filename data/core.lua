@@ -32,7 +32,7 @@ RGX:RequireContract("RGX-Hello", 1, "2.22.0")
 RGXAddon "RGX-Hello" {
     dbName  = "RGXHelloDB",
     slash   = "rgxhello",
-    minimap = "Interface\\AddOns\\RGX-Framework\\media\\logo.tga",
+    minimap = "Interface\\AddOns\\RGX-Hello\\media\\icon.tga",
 
     db = {
         enabled = true,
