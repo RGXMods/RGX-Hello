@@ -1,6 +1,10 @@
 # Changelog
 
-## Current Release: [v1.8.44](changelogs/1.8.44.md) - 2026-12-13
+## Current Release: [v1.8.45](changelogs/1.8.45.md) - 2026-12-13
+
+- Require RGX-Framework 2.28.4 for the shared card header styling.
+
+## [v1.8.44](changelogs/1.8.44.md) - 2026-12-13
 
 - Use the CurseForge pickaxe for the addon list and minimap.
 - Require RGX-Framework 2.28.3 in all six client manifests for the shared debug header fix.
