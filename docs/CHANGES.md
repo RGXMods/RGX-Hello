@@ -1,6 +1,10 @@
 # Changelog
 
-## Current Release: [v1.8.47](changelogs/1.8.47.md) - 2026-12-13
+## Current Release: [v1.8.48](changelogs/1.8.48.md) - 2026-12-14
+
+- Require RGX-Framework 2.28.7, which routes declarative chat and the welcome through the shared chat helper.
+
+## [v1.8.47](changelogs/1.8.47.md) - 2026-12-13
 
 - Require RGX-Framework 2.28.6, which ships the shared family debug page.
 
