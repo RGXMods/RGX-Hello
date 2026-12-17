@@ -1,6 +1,10 @@
 # Changelog
 
-## Current Release: [v1.8.50](changelogs/1.8.50.md) - 2026-12-17
+## Current Release: [v1.8.51](changelogs/1.8.51.md) - 2026-12-17
+
+- Require RGX-Framework 2.28.10, which stops injecting a generic gear icon into plain settings cards that do not pass a card icon.
+
+## [v1.8.50](changelogs/1.8.50.md) - 2026-12-17
 
 - Require RGX-Framework 2.28.9, whose default options-panel Debug action opens the shared diagnostics page inside the panel instead of a placeholder chat message.
 
