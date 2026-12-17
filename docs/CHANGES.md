@@ -1,6 +1,10 @@
 # Changelog
 
-## Current Release: [v1.8.49](changelogs/1.8.49.md) - 2026-12-16
+## Current Release: [v1.8.50](changelogs/1.8.50.md) - 2026-12-17
+
+- Require RGX-Framework 2.28.8 for the tighter shared header action inset.
+
+## [v1.8.49](changelogs/1.8.49.md) - 2026-12-16
 
 - Require RGX-Framework 2.28.8 for the tighter shared header action inset.
 
